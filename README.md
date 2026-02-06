@@ -1,3 +1,15 @@
-This is my first repository.
 
-My project involves processing two *.xml files as input, and at the output we get a *.xml file with consolidated data from the two input files.
+## Генерація SSH ключа локально (PowerShell або CMD)
+Win + R, пишемо PowerShell або CMD:
+```bash
+ssh-keygen -t ed25519 -C "your_email@example.com"
+```
+## Windows :: додавання SSH ключа (Powershell або CMD)
+```bash
+ssh-add.exe C:\Users\user\.ssh\id_ed25519
+```
+Перевірка стану, вибір ручного запуску, запуск SSH агента
+```powershell
+Get-Service ssh-agent | Set-Service -StartupType Manual
+Start-Service ssh-agent
+```
