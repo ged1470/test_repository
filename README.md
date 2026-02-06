@@ -13,3 +13,7 @@ ssh-add.exe C:\Users\user\.ssh\id_ed25519
 Get-Service ssh-agent | Set-Service -StartupType Manual
 Start-Service ssh-agent
 ```
+## Гарний посібник по запуску SSH на  Windows Server (Powershell)
+```powershell
+https://hostpro.ua/wiki/vps/how-to-set-up-ssh-server-on-windows/
+```
